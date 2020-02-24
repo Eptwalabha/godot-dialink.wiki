@@ -1,6 +1,14 @@
 # Dialink
 A Godot 3.2 plugin to easily handle dialogs in your game
 
+# Content
+
+1. [Install](install)
+2. [How to use the new `DialogSystem` node](how-to)
+3. [Your first dialog](new-dialog)
+4. [Complete structure of the JSON file](json-struct)
+
+# Additional
 ## What this plugin isn't
 - A node to display dialogs
 - A dialog editor
