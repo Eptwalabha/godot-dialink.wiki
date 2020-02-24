@@ -1,0 +1,1 @@
+# Complete structure of the JSON file
