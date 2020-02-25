@@ -43,7 +43,7 @@ Once the plugin is activated, you should see a new `DialogSystem` node in the no
 Add it to your Scene (you can add more than one).  
 
 ## Set up the new node
-In order to work, you need to provide to the new node with a JSON file where all your dialogs are defined.
+In order to work, you need to provide the new node with a JSON file where all your dialogs are defined.
 For the sake of this tutorial, we'll use the following JSON file (`my-simple-dialog.json`):
 ``` json
 {
@@ -85,7 +85,7 @@ dialogs.start("hello-world")
 That's it, you're all set up!
 
 ## Let's chat a bit  
-If you want to know what dialog to display next, you just have to call the `next()` function:
+If you want to know what dialog to display next, just call the `next()` function:
 ``` gdscript
 var dialog_content = dialogs.next()
 ```
@@ -95,7 +95,7 @@ This will return a `Dictionary` containing the current line of dialog to display
     'text': "Hello my friend."
 }
 ```
-Calling `next()` again will return the choices you need to display to your player:
+In this example, calling `next()` again will return the choices you need to display to your player:
 ``` gdscript
 {
     'text': "How are you?",
